@@ -1,0 +1,6 @@
+/* App-specific styles (minimal, design system is in index.css) */
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
